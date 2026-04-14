@@ -77,12 +77,12 @@ See [React Native](react-native) to learn more about `FFmpegKit` for `React Nati
 Use `android.sh`, `ios.sh`, `linux.sh`, `macos.sh` and `tvos.sh` to build `FFmpegKit` for each native platform.
 
 All scripts support additional options to enable optional libraries and disable platform architectures. See
-[Building](https://github.com/arthenica/ffmpeg-kit/wiki/Building) wiki page for the details.
+[Building](https://github.com/arthe'nica/ffmpeg-kit/wiki/Building) wiki page for the details.
 
 ### 8. FFmpegKit Library
 
 `FFmpegKit` is a wrapper library that allows you to easily run `FFmpeg`/`FFprobe` commands in applications. It 
-provides additional features on top of `FFmpeg` to enable platform specific resources, control how commands are 
+provides additional features on top of `FFmpeg` to enable `platform specific resources, control how commands are 
 executed and how the results are handled.
 
 `Android` library of `FFmpegKit` has a `Java` API, `Apple` libraries (`iOS`, `macOS`, `tvOS`) have an `Objective-C`

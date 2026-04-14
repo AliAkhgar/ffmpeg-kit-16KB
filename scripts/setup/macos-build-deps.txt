@@ -1,0 +1,20 @@
+# Homebrew packages required for Android ffmpeg-kit full-gpl build on macOS
+autoconf
+automake
+libtool
+pkg-config
+cmake
+ninja
+meson
+nasm
+yasm
+autogen
+gettext
+svn
+groff
+coreutils
+gnu-sed
+gawk
+make
+git
+wget
